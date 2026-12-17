@@ -1,0 +1,169 @@
+{
+  "fatti": {
+    "data": "2026-12-16",
+    "prossimo_ribilanciamento_strategie": "2026-12-31",
+    "tasso_tbill_annuo": 0.0428,
+    "segnali": {
+      "SPY": {
+        "nome": "azioni USA",
+        "rend_12m": 0.0337,
+        "rend_1g": 0.011,
+        "rend_1m": -0.0592,
+        "vol_3m": 0.2097,
+        "trend": "positivo",
+        "prezzo": 696.15
+      },
+      "EFA": {
+        "nome": "azioni sviluppate ex-USA",
+        "rend_12m": 0.0254,
+        "rend_1g": -0.0016,
+        "rend_1m": -0.0621,
+        "vol_3m": 0.1787,
+        "trend": "positivo",
+        "prezzo": 95.67
+      },
+      "EEM": {
+        "nome": "azioni emergenti",
+        "rend_12m": 0.0677,
+        "rend_1g": 0.0193,
+        "rend_1m": -0.0383,
+        "vol_3m": 0.3264,
+        "trend": "positivo",
+        "prezzo": 55.85
+      },
+      "IWM": {
+        "nome": "small cap USA",
+        "rend_12m": 0.0409,
+        "rend_1g": 0.0077,
+        "rend_1m": -0.0489,
+        "vol_3m": 0.216,
+        "trend": "positivo",
+        "prezzo": 258.54
+      },
+      "TLT": {
+        "nome": "Treasury USA 20+ anni",
+        "rend_12m": -0.0216,
+        "rend_1g": -0.0084,
+        "rend_1m": 0.0326,
+        "vol_3m": 0.1157,
+        "trend": "negativo",
+        "prezzo": 81.64
+      },
+      "IEF": {
+        "nome": "Treasury USA 7-10 anni",
+        "rend_12m": -0.0078,
+        "rend_1g": -0.0041,
+        "rend_1m": 0.0206,
+        "vol_3m": 0.0647,
+        "trend": "negativo",
+        "prezzo": 91.79
+      },
+      "GLD": {
+        "nome": "oro",
+        "rend_12m": -0.1534,
+        "rend_1g": -0.0119,
+        "rend_1m": -0.0505,
+        "vol_3m": 0.2686,
+        "trend": "negativo",
+        "prezzo": 335.09
+      },
+      "DBC": {
+        "nome": "materie prime",
+        "rend_12m": 0.2965,
+        "rend_1g": 0.0074,
+        "rend_1m": -0.0542,
+        "vol_3m": 0.1748,
+        "trend": "positivo",
+        "prezzo": 28.61
+      },
+      "VNQ": {
+        "nome": "immobiliare USA",
+        "rend_12m": 0.0969,
+        "rend_1g": 0.0023,
+        "rend_1m": -0.0144,
+        "vol_3m": 0.1599,
+        "trend": "positivo",
+        "prezzo": 94.84
+      }
+    },
+    "conti": [
+      {
+        "conto": "rp_momentum",
+        "strategia": "Risk parity + momentum 12 mesi (9 ETF multi-asset)",
+        "stato": "attivo",
+        "data": "2026-12-16",
+        "valore": 9604.74,
+        "rendimento_da_avvio": -0.0395,
+        "drawdown": -0.0395,
+        "liquidita": 0.4761,
+        "posizioni": {
+          "SPY": 0.0767,
+          "EFA": 0.0622,
+          "EEM": 0.0409,
+          "IWM": 0.0569,
+          "DBC": 0.1747,
+          "VNQ": 0.1124
+        },
+        "ordini_prossima_chiusura": [],
+        "eventi_oggi": []
+      },
+      {
+        "conto": "tsmom_9etf",
+        "strategia": "Momentum 12 mesi, pesi uguali (stessi 9 ETF)",
+        "stato": "attivo",
+        "data": "2026-12-16",
+        "valore": 9491.66,
+        "rendimento_da_avvio": -0.0508,
+        "drawdown": -0.0508,
+        "liquidita": 0.3441,
+        "posizioni": {
+          "SPY": 0.1078,
+          "EFA": 0.1091,
+          "EEM": 0.1073,
+          "IWM": 0.1079,
+          "DBC": 0.1095,
+          "VNQ": 0.1143
+        },
+        "ordini_prossima_chiusura": [],
+        "eventi_oggi": []
+      },
+      {
+        "conto": "ai_analyst",
+        "strategia": "Idee dell'analista AI (esperimento, stessi 9 ETF)",
+        "stato": "attivo",
+        "data": "2026-12-16",
+        "valore": 10048.56,
+        "rendimento_da_avvio": 0.0049,
+        "drawdown": 0.0,
+        "liquidita": 1.0,
+        "posizioni": {},
+        "ordini_prossima_chiusura": [],
+        "eventi_oggi": []
+      },
+      {
+        "conto": "trend_multi",
+        "strategia": "Trend su più orizzonti 1-3-6-12 mesi (stessi 9 ETF)",
+        "stato": "attivo",
+        "data": "2026-12-16",
+        "valore": 9902.5,
+        "rendimento_da_avvio": -0.0097,
+        "drawdown": -0.0169,
+        "liquidita": 0.7274,
+        "posizioni": {
+          "SPY": 0.0263,
+          "EFA": 0.0266,
+          "EEM": 0.0262,
+          "IWM": 0.0263,
+          "TLT": 0.0285,
+          "IEF": 0.0283,
+          "DBC": 0.0267,
+          "VNQ": 0.0837
+        },
+        "ordini_prossima_chiusura": [],
+        "eventi_oggi": []
+      }
+    ]
+  },
+  "ai": null,
+  "idee_applicate": false
+}
